@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+faiss-cpu
+PyMuPDF
+sentence-transformers
+rank_bm25
+pytesseract
+pdf2image
+python-dotenv
+pydantic
+python-multipart
+requests
